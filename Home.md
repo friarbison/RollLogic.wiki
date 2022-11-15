@@ -1,14 +1,21 @@
-Welcome to the RollLogic wiki!
-RollLogic is an addon that assists groups when rolls are used to determined group members or distribute loot.
+Welcome to the RollLogic wiki!   (Everything is a Work-In-Progress)
+ 
+RollLogic is an addon that can offer assistance when rolls are used to determined group members or distribute loot.  It can be commanded completely with slash commands but once activated, the frame has the necessary tools, buttons, to complete the task and dismiss the addon. The slash shortcut for '/RollLogic' is '/rl', if you are like me and typing is work.
 
-It can be commanded using all slash commands but once activated, the frame has the necessary tools to complete the task and then dismiss the addon.
-there is a shortcut for RollLogic if you are like me and typing is work.
+Slash Commands:
+‘/rl on’ will activate the addon and display the frame. 
+‘/rl off’ dismisses the addon.
+‘/rl v’ show the current version. 
+‘/rl s" or ‘/rl sort’ will sort the rolls AFTER everyone has rolled.  
+	Be sure to have the addon activated prior to rolls beginning.
 
-"/rl on" will activate the addon and display the frame. 
-"/rl off" dismissed the addon
-"/rl v" show the current version.
-"/rl s" or "rl sort" will sort the rolls AFTER everyone has rolled.
+I don't want to get into your business at all, but you probably need or have a designated lead to direct the flow when forming groups or distributing loot.  Everyone who has the addon will be able to perform the same so it would seem chaotic for more than one to announce results.  Just sayin'.
 
-First, activate RollLoginc.  Then, the lead directs the group to roll, for whatever purpose.  The frame will show the number of rolls and when everyone has had an opportunity to roll, the designated lead will press the "Sort" button to get the list, ordered low to high.
-Should someone roll twice, it will be indicated with a "*" in forn of their name.
-If rolls are duplicated, same value, it will be indicated by a ">" preceding the players names.
+First, activate RollLogic. Then, the lead directs the group to roll, for whatever purpose. The frame will show the number of rolls and when everyone has had an opportunity to roll, the designated lead will press the "Sort" button to get the list, ordered low to high. Should someone roll twice, it will be indicated with a "*" in front of their name. If rolls are duplicated, a tie, it will be indicated by a ">" preceding their name.
+
+Groups of three are color-coded for easier viewing.
+
+One day, I intend to put a 'roll-off' frame for ties/duplicated but i have to catchup before DragonFlight!
+Hope you can have fun with this and in the game!  See you in Azeroth!
+
+friarbison
